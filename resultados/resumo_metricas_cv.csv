@@ -1,0 +1,10 @@
+cenario,modelo,f1_media,f1_dp,recall_media,recall_dp,pr_auc_media,pr_auc_dp
+Cenário 1,Random Forest,0.549,0.0215,0.476,0.0282,0.628,0.0235
+Cenário 1,Regressão Logística,0.627,0.018,0.8037,0.0266,0.6588,0.0269
+Cenário 1,XGBoost,0.598,0.0234,0.6476,0.0303,0.627,0.0251
+Cenário 2,Random Forest,0.5503,0.0207,0.4797,0.0256,0.623,0.0173
+Cenário 2,Regressão Logística,0.6261,0.0134,0.8027,0.0196,0.6587,0.0212
+Cenário 2,XGBoost,0.5988,0.0207,0.6499,0.0315,0.629,0.0236
+Cenário 3,Random Forest,0.5508,0.0212,0.4788,0.0259,0.6288,0.0204
+Cenário 3,Regressão Logística,0.6304,0.0143,0.7947,0.0197,0.6685,0.0212
+Cenário 3,XGBoost,0.5999,0.0183,0.6498,0.0283,0.6326,0.0253
